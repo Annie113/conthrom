@@ -1,0 +1,269 @@
+/* ------------------- BASE ---------------------*/
+
+/* -- FONTS -- */
+@font-face {
+  font-family: 'Ubuntu Bold';
+  src: url('fonts/Ubuntu-Bold.ttf') format('truetype');
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: 'Ubuntu Regular';
+  src: url('fonts/Ubuntu-Regular.ttf') format('truetype');
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: 'Righteous Regular';
+  src: url('fonts/Righteous-Regular.ttf') format('truetype');
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: 'Modern Serif Eroded';
+  src: url('fonts/Modern-Serif-Eroded.ttf') format('truetype');
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'OpenSans Regular';
+  src: url('fonts/OpenSans-Regular.ttf') format('truetype');
+  font-weight: 700;
+}
+
+h1, h2, h3, h4 {
+  letter-spacing: 1px;
+  color: #313641;
+  font-family: 'Righteous Regular', sans-serif;
+}
+
+p {
+  font-family: 'Ubuntu Regular', sans-serif;   
+}
+
+.btn {
+  background-color: #4ab0c3;
+  color: white;
+  padding: 10px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background-color: #3a8fa0;
+}
+
+/* ---------------------- HEADER --------------------- */
+
+/* -- NAVBAR -- */
+.custom-nav {
+  background-color: #333947; 
+  padding: 20px 0;
+}
+
+.nav-link:hover {
+  color: #1a989a;
+}
+
+.nav-link {
+  position: relative;
+  text-decoration: none;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 11%;
+  bottom: 0;
+  width: 0%;
+  height: 1px;
+  background-color: #1a989a;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #1a989a;
+}
+
+.nav-link:hover::after {
+  width: 82%;
+}
+
+/* -- BANNER -- */
+.banner-section {
+  min-height: 500px;
+  background: url('images/banner.jpg') center/cover no-repeat;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* ------------------- MAIN ----------------------- */
+
+/* -- TEXT AND IMAGE -- */
+.eyebrow {
+  color: #00a6a6; 
+  line-height: 1.2;
+  font-size: 1.2rem;
+  font-family: 'Righteous Regular', sans-serif;
+}
+
+.left-column {
+  padding-right: 60px;
+}
+
+.lead {
+  font-family: 'Ubuntu Bold', sans-serif;  
+  font-size: 1rem;
+}
+
+/* -- SERVICE CARDS -- */
+.card1 {
+  background-color:#f2f3f5;
+}
+
+.card2 {
+ background-color: #eaeaea;
+}
+
+.card3 {
+ background-color:#e3e3e3;
+}
+
+.service-card {
+  padding: 120px 60px 60px;
+}
+
+.projecten {
+  color: #1a989a;
+}
+
+.underline-cards {
+  width: 85px;         
+  height: 3px;         
+  background-color: #accbd1;  
+  margin-top: 5px;
+  border-radius: 2px;  
+}
+
+.service-title {
+  position: relative;
+  display: inline-block;   
+}
+
+/* -- ONZE PROJECTEN -- */
+
+.onze-projecten {
+   padding-right: 50px;
+}
+
+.underline-projecten {
+  width: 75px;         
+  height: 3px;         
+  background-color: #a6b9c1;  
+  margin-top: 5px;
+  border-radius: 2px;  
+}
+
+.grote-loods {
+  max-height: 452px;
+  background: url('images/grote-loods.jpg') center/cover no-repeat;
+  overflow: hidden;
+}
+
+/* ------------------- FOOTER ----------------------- */
+
+.footer-section {
+  background-color: #333947; 
+}
+
+.footer-text {
+  padding-right: 60px;
+}
+
+.footer-title {
+  color: #1a989a;
+}
+
+.underline-footer {
+  width: 55px;         
+  height: 3px;         
+  background-color: #a6b9c1;  
+  margin-top: 5px;
+  border-radius: 2px;  
+}
+
+/* -- Social icons -- */
+.social-icon {
+  width: 40px;
+  height: 40px;
+  color: #fff;
+  border: 1px solid #fff; 
+  border-radius: 50%;         
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.social-icon i {
+  font-size: 18px;
+}
+
+.social-icon:hover {
+  background: #fff;
+  color: #1f1f1f;
+}
+
+
+/* ---------------- RESPONSIVES ------------------- */
+
+@media (max-width: 425px) {
+  .logo {
+    width: 200px; 
+  }
+}
+
+@media (min-width: 426px) {
+  .contact {
+    min-width: 177px;
+  }
+  
+  .socials {
+    min-width: 183px;
+  }
+}
+
+@media (min-width: 768px) {
+  .navbar-brand, .banner-title {
+    padding-left: 80px; 
+  }
+  .left-column {
+    padding-left: 0px;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-link::after {
+    left: 0%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .row {
+   justify-content: center;
+  }
+}
+
+@media (min-width: 1400px) {
+  .navbar-brand {
+    padding-left: 100px;
+  } 
+  
+  .banner-title {
+    padding-left: 110px;
+  }
+}
+
+
+
